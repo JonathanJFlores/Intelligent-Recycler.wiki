@@ -1,1 +1,1 @@
-# Welcome to the Intelligent-Recycler wiki!
+### Welcome to the Intelligent-Recycler wiki!
